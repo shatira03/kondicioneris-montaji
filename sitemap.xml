@@ -1,17 +1,75 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://kondicioneris-montaji.ge/</loc></url>
-<url><loc>https://kondicioneris-montaji.ge/montaji/</loc></url>
-<url><loc>https://kondicioneris-montaji.ge/sheketeba/</loc></url>
-<url><loc>https://kondicioneris-montaji.ge/wmenda/</loc></url>
-<url><loc>https://kondicioneris-montaji.ge/freonis-shevseba/</loc></url>
-<url><loc>https://kondicioneris-montaji.ge/demontaji/</loc></url>
-<url><loc>https://kondicioneris-montaji.ge/platis-sheketeba/</loc></url>
-<url><loc>https://kondicioneris-montaji.ge/en/</loc></url>
-<url><loc>https://kondicioneris-montaji.ge/en/montaji/</loc></url>
-<url><loc>https://kondicioneris-montaji.ge/en/sheketeba/</loc></url>
-<url><loc>https://kondicioneris-montaji.ge/en/wmenda/</loc></url>
-<url><loc>https://kondicioneris-montaji.ge/en/freonis-shevseba/</loc></url>
-<url><loc>https://kondicioneris-montaji.ge/en/demontaji/</loc></url>
-<url><loc>https://kondicioneris-montaji.ge/en/platis-sheketeba/</loc></url>
+
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+
+  <url>
+       <loc>https://kondicioneris-montaji.ge/</loc>
+       <lastmod>2026-12-23T07:32:50+00:00</lastmod>
+       <priority>1.0000</priority>
+  </url>
+  <url>
+       <loc>https://kondicioneris-montaji.ge/en/</loc>
+       <lastmod>2026-12-23T07:32:50+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://kondicioneris-montaji.ge/montaji/</loc>
+       <lastmod>2026-12-23T07:32:50+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://kondicioneris-montaji.ge/demontaji/</loc>
+       <lastmod>2026-12-23T07:32:50+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://kondicioneris-montaji.ge/wmenda/</loc>
+       <lastmod>2026-12-23T07:32:50+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://kondicioneris-montaji.ge/freonis-shevseba/</loc>
+       <lastmod>2026-12-23T07:32:50+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://kondicioneris-montaji.ge/platis-sheketeba/</loc>
+       <lastmod>2026-12-23T07:32:50+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://kondicioneris-montaji.ge/en/montaji/</loc>
+       <lastmod>2026-12-23T07:32:50+00:00</lastmod>
+       <priority>0.6400</priority>
+  </url>
+  <url>
+       <loc>https://kondicioneris-montaji.ge/en/sheketeba/</loc>
+       <lastmod>2026-12-23T07:32:50+00:00</lastmod>
+       <priority>0.6400</priority>
+  </url>
+  <url>
+       <loc>https://kondicioneris-montaji.ge/en/wmenda/</loc>
+       <lastmod>2026-12-23T07:32:50+00:00</lastmod>
+       <priority>0.6400</priority>
+  </url>
+  <url>
+       <loc>https://kondicioneris-montaji.ge/en/freonis-shevseba/</loc>
+       <lastmod>2026-12-23T07:32:50+00:00</lastmod>
+       <priority>0.6400</priority>
+  </url>
+  <url>
+       <loc>https://kondicioneris-montaji.ge/en/demontaji/</loc>
+       <lastmod>2026-12-23T07:32:50+00:00</lastmod>
+       <priority>0.6400</priority>
+  </url>
+  <url>
+       <loc>https://kondicioneris-montaji.ge/en/platis-sheketeba/</loc>
+       <lastmod>2026-12-23T07:32:50+00:00</lastmod>
+       <priority>0.6400</priority>
+  </url>
+  <url>
+       <loc>https://kondicioneris-montaji.ge/sheketeba/</loc>
+       <lastmod>2026-12-23T07:32:50+00:00</lastmod>
+       <priority>0.6400</priority>
+  </url>
 </urlset>
